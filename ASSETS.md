@@ -84,8 +84,7 @@ the 4K `03-wood` by `tools/promo/steam_art.py press`) are the JPEG masters as th
 are; the library hero is re-encoded as JPEG at quality 95.
 `cozy-necromancy-presskit.zip` holds all of `files/`. Rebuild there and copy the
 directory over rather than editing it here. The icon is the one picture in it that is
-model-generated: the kit offers it because it is the game's icon on Steam, and says
-so beside it and in its AI statement. The page also uses `cn-trailer.webp` and
+model-generated: the kit offers it because it is the game's icon on Steam. The page also uses `cn-trailer.webp` and
 `cn-og.jpg` from the Cozy Necromancy page above.
 
 ## False Edge page

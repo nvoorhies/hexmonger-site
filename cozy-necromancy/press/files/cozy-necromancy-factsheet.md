@@ -7,8 +7,8 @@ A gentle mystery about a village that cannot let go of its dead.
 | Developer | Nathaniel Voorhies, working as Hexmonger (solo developer) |
 | Publisher | Hexmonger (self-published) |
 | Platforms | Windows, macOS and Linux (Steam). iOS and Android later |
-| Release | Late October 2026 on Steam. A free demo, the opening and Luna's story, is on Steam now |
-| Price | US$9.99 on Steam |
+| Release | October 30, 2026 on Steam (out now) |
+| Price | US$7.99 on Steam |
 | Genre | Cozy mystery RPG, with no combat |
 | Players | Single player |
 | Input | Controller, or keyboard and mouse |
@@ -108,7 +108,7 @@ themselves, and stories that ask you to understand rather than fight.
 | Business | Sole proprietorship: Nathaniel Voorhies, doing business as Hexmonger |
 | Based in | San Mateo County, California, USA |
 | Engine | Godot 4, for every game |
-| Games | **Castles in the Sand**: a cozy beach-building game with real water. Out now, free on iPhone and iPad and in the browser on itch.io; Android to follow<br>**Cozy Necromancy**: a cozy mystery RPG with no combat. Steam, late October 2026, with a free demo now<br>**Tin Coffins**: a cel-shaded mech roguelite shooter. Steam, expected December 2026, with a free demo now<br>**Goblin Hunt**: a top-down fantasy RPG drawn in pen-and-ink black and white. In development for phones, tablets and browser |
+| Games | **Castles in the Sand**: a cozy beach-building game with real water. Out now, free on iPhone and iPad and in the browser on itch.io; Android to follow<br>**Cozy Necromancy**: a cozy mystery RPG with no combat. Out now on Steam (October 30, 2026)<br>**Tin Coffins**: a cel-shaded mech roguelite shooter. Out now on Steam (December 7, 2026), with a free demo<br>**Goblin Hunt**: a top-down fantasy RPG drawn in pen-and-ink black and white. In development for phones, tablets and browser |
 | Principles | No accounts. Ads never interrupt play and can always be declined. Every privacy policy is published and versioned in the open |
 | Website | https://hexmonger.com |
 | Contact | press@hexmonger.com, support@hexmonger.com |
@@ -126,8 +126,7 @@ became Castles in the Sand, which came out free on iPhone and iPad in September
 Cozy Necromancy went into production in January 2026, as a mystery about
 helping a village's restless dead move on by listening rather than fighting.
 Its villagers' small talk comes from a language model small enough to run on
-the player's own machine, while every line of the story is written by hand. Its
-free demo, the opening and Luna's story, came to Steam in October 2026. Tin
-Coffins, a mech shooter, followed in May and Goblin Hunt, a pen-and-ink RPG for
+the player's own machine, while every line of the story is written by hand. It
+came out on Steam on October 30, 2026. Tin Coffins, a mech shooter, followed in May and Goblin Hunt, a pen-and-ink RPG for
 phones and browsers, in July. The studio's website and its openly versioned
 privacy policies went live in September.
