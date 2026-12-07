@@ -7,7 +7,7 @@ A mech roguelite shooter where the pilot is a version number.
 | Developer | Nathaniel Voorhies, working as Hexmonger (solo developer) |
 | Publisher | Hexmonger (self-published) |
 | Platforms | Windows, macOS and Linux (Steam) |
-| Release | December 2026 on Steam. A free demo is on Steam now |
+| Release | December 7, 2026 on Steam (out now). A free demo is on Steam too |
 | Price | US$14.99 on Steam |
 | Genre | Third-person mech roguelite shooter |
 | Players | Single-player campaign; online co-op for up to four players (Steam, or LAN) |
@@ -137,7 +137,7 @@ themselves, and stories that ask you to understand rather than fight.
 | Business | Sole proprietorship: Nathaniel Voorhies, doing business as Hexmonger |
 | Based in | San Mateo County, California, USA |
 | Engine | Godot 4, for every game |
-| Games | **Castles in the Sand**: a cozy beach-building game with real water. Out now, free on iPhone and iPad and in the browser on itch.io; Android to follow<br>**Cozy Necromancy**: a cozy mystery RPG with no combat. Steam, expected October 2026, with a free demo now<br>**Tin Coffins**: a cel-shaded mech roguelite shooter. Steam, expected December 2026, with a free demo now<br>**Goblin Hunt**: a top-down fantasy RPG drawn in pen-and-ink black and white. In development for phones, tablets and browser |
+| Games | **Castles in the Sand**: a cozy beach-building game with real water. Out now, free on iPhone and iPad and in the browser on itch.io; Android to follow<br>**Cozy Necromancy**: a cozy mystery RPG with no combat. Steam, expected October 2026, with a free demo now<br>**Tin Coffins**: a cel-shaded mech roguelite shooter. Out now on Steam (December 7, 2026), with a free demo<br>**Goblin Hunt**: a top-down fantasy RPG drawn in pen-and-ink black and white. In development for phones, tablets and browser |
 | Principles | No accounts. Ads never interrupt play and can always be declined. Every privacy policy is published and versioned in the open |
 | Website | https://hexmonger.com |
 | Contact | press@hexmonger.com, support@hexmonger.com |
@@ -160,5 +160,5 @@ think. In under five months it grew into a full campaign: a cloned pilot called
 Talon, three theaters of war across procedurally generated cities, and a death
 that hands the controls to the next copy. Goblin Hunt, a pen-and-ink RPG for
 phones and browsers, followed in July. The studio's website and its openly
-versioned privacy policies went live in September, and Tin Coffins comes to
-Steam in December 2026, about six months after its first line of code.
+versioned privacy policies went live in September, and Tin Coffins came
+out on Steam on December 7, 2026, about six months after its first line of code.
