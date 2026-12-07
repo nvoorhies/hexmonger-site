@@ -64,13 +64,12 @@ failing check does not deploy.
   Apple redirects to the visitor's own storefront. The Castles page also
   carries an `apple-itunes-app` meta tag, which puts Safari's Smart App
   Banner (Get / Open) on top of the page on iPhone and iPad.
-- **The Steam pages** — Tin Coffins (`app/4943260`) came out on Steam on
-  December 7, 2026: its page says "Buy on Steam" in four places (the nav
-  button, the hero, the closing section and the footer), and so does the
-  home page's hero. Cozy Necromancy's page (`app/5349910`) still asks for a
-  wishlist in the same four places, and the home page links it as "Play the
-  demo on Steam" with a *Demo available* tag. Both are in the home page's
-  *Elsewhere* list. Every one of
+- **The Steam pages** — Cozy Necromancy (`app/5349910`) came out on Steam
+  on October 30, 2026 and Tin Coffins (`app/4943260`) on December 7, 2026.
+  Each game's page says "Buy on Steam" in four places: the nav button, the
+  hero, the closing section and the footer. The home page says it too, for
+  Tin Coffins in the hero and Cozy Necromancy in its section below, and
+  links both from the *Elsewhere* list. Only Tin Coffins has a demo up. Every one of
   those links carries UTM tags
   (`utm_source=hexmonger.com&utm_medium=website`, `utm_campaign` = the page,
   `utm_content` = where on it: `nav`, `hero`, `closing`, `footer`,
