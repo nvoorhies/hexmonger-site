@@ -137,7 +137,7 @@ themselves, and stories that ask you to understand rather than fight.
 | Business | Sole proprietorship: Nathaniel Voorhies, doing business as Hexmonger |
 | Based in | San Mateo County, California, USA |
 | Engine | Godot 4, for every game |
-| Games | **Castles in the Sand**: a cozy beach-building game with real water. Out now, free on iPhone and iPad and in the browser on itch.io; Android to follow<br>**Cozy Necromancy**: a cozy mystery RPG with no combat. Steam, expected October 2026, with a free demo now<br>**Tin Coffins**: a cel-shaded mech roguelite shooter. Out now on Steam (December 7, 2026), with a free demo<br>**Goblin Hunt**: a top-down fantasy RPG drawn in pen-and-ink black and white. In development for phones, tablets and browser |
+| Games | **Castles in the Sand**: a cozy beach-building game with real water. Out now, free on iPhone and iPad and in the browser on itch.io; Android to follow<br>**Cozy Necromancy**: a cozy mystery RPG with no combat. Out now on Steam (October 30, 2026)<br>**Tin Coffins**: a cel-shaded mech roguelite shooter. Out now on Steam (December 7, 2026), with a free demo<br>**Goblin Hunt**: a top-down fantasy RPG drawn in pen-and-ink black and white. In development for phones, tablets and browser |
 | Principles | No accounts. Ads never interrupt play and can always be declined. Every privacy policy is published and versioned in the open |
 | Website | https://hexmonger.com |
 | Contact | press@hexmonger.com, support@hexmonger.com |
