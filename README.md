@@ -16,14 +16,14 @@ store reviewers saw. This site only links to them.
 
 | path | what it is |
 | --- | --- |
-| `index.html` | the home page: the games in order (Tin Coffins as the hero, then Cozy Necromancy and Castles in the Sand side by side with their pictures, then Goblin Hunt in the workshop), studio, contact |
+| `index.html` | the home page: the games in order (Tin Coffins as the hero, then False Edge, Cozy Necromancy and Castles in the Sand side by side with their pictures, then Goblin Hunt in the workshop), studio, contact |
 | `castles-in-the-sand/index.html` | the Castles in the Sand page, styled like the game (`assets/castles.css`) |
 | `goblin-hunt/index.html` | the Goblin Hunt page, set like an old printed rulebook (`assets/goblin-hunt.css`) |
 | `tin-coffins/index.html` | the Tin Coffins page, dressed like the game's briefing terminal (`assets/tin-coffins.css`) |
 | `tin-coffins/press/` | the Tin Coffins press kit: the page, thumbnails, every download in `files/` and the zip (~60 MB). **Generated** in nvoorhies/robot-fps (`tools/promo/build_presskit.py`) |
 | `cozy-necromancy/press/` | the Cozy Necromancy press kit, laid out the same way (~85 MB, the zip 43 MB). **Generated** in nvoorhies/cute-fantasy (`tools/promo/build_presskit.py`) |
-| `false-edge/index.html` | the False Edge page (dungeon-crawl, nvoorhies/dungeon-crawl), dressed like the game's capsules: dark stone, EB Garamond capitals and the teal blade-edge rule (`assets/false-edge.css`). **Not announced yet**: `noindex`, not in `sitemap.xml`, not linked from the home page or the press page, the Steam buttons are "soon" placeholders and the trailer is a still. Its copy follows dungeon-crawl `steam/store_page.md` |
-| `false-edge/press/` | the False Edge press kit, a skeleton hand-made here: the facts, the screenshots (`files/screenshots/`, with WebP thumbnails in `img/`), and dashed *To write* boxes and slots for what isn't there yet (descriptions, key art, logos, trailer, credits, zip, fact sheet). Once those exist it should be generated in dungeon-crawl like the other two kits |
+| `false-edge/index.html` | the False Edge page (nvoorhies/dungeon-crawl): dark stone, EB Garamond and the logo's teal blade edge (`assets/false-edge.css`). Its copy follows the live Steam page. It says only "coming soon": whether the game launches in Early Access is undecided |
+| `false-edge/press/` | the False Edge press kit, hand-made here: the page, thumbnails, every download in `files/` and the zip (16 MB) of `files/`. Change `files/` and the zip has to be made again |
 | `press-kit/index.html` | the studio's press page: the kits there are, studio facts and the press address. Linked from the home page's contact section and footer |
 | `blog/` | the blog: an index, a feed, and a folder per post. **Generated** by `blog-editor/` — edit posts there, not here |
 | `404.html` | the not-found page (Pages serves it for any missing path) |
@@ -79,6 +79,9 @@ failing check does not deploy.
   "Wishlist on Steam" to "Buy on Steam" (or "Play on Steam"), retitle the
   closing section, drop "In development", and add an `Offer` to the page's
   JSON-LD.
+- **False Edge on Steam** (`app/5493480`) — up as "coming soon" since
+  December 2026, so its links say "Wishlist on Steam", in the same places and
+  with the same UTM tags. Its trailer is only on Steam: the posters link there.
 - **The trailers** — the Castles and Cozy Necromancy pages play theirs from
   YouTube, but load nothing from YouTube until someone presses play (each
   iframe's `srcdoc` is a local poster). To change a video, change its ID in
