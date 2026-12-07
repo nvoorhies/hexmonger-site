@@ -4,10 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "c70e203b565e403fb495942f9dd584ec"}'></script><!-- End Cloudflare Web Analytics -->
-<!-- A skeleton, not announced: drop noindex at the reveal, with the game page's. -->
-<meta name="robots" content="noindex">
 <title>False Edge press kit</title>
-<meta name="description" content="Press kit for False Edge, a co-op dungeon crawler from Hexmonger with physics-simulated sword fighting, coming to Steam Early Access. Fact sheet, descriptions, screenshots and how to reach the developer.">
+<meta name="description" content="Press kit for False Edge, a co-op dungeon crawler from Hexmonger with physics-simulated sword fighting, coming soon to Steam. Fact sheet, descriptions, screenshots, logos and key art, and how to reach the developer.">
 <link rel="canonical" href="https://hexmonger.com/false-edge/press/">
 <meta name="theme-color" content="#0c0d11">
 <link rel="icon" href="/assets/img/hexmonger-mark.svg" type="image/svg+xml">
@@ -17,7 +15,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Hexmonger">
 <meta property="og:title" content="False Edge press kit">
-<meta property="og:description" content="Fact sheet, screenshots and descriptions for False Edge, a co-op dungeon crawler where every cut is drawn.">
+<meta property="og:description" content="Fact sheet, screenshots, logos and key art for False Edge, a co-op dungeon crawler where every cut is drawn.">
 <meta property="og:url" content="https://hexmonger.com/false-edge/press/">
 <meta property="og:image" content="https://hexmonger.com/assets/img/fe-og.jpg">
 <meta property="og:image:width" content="1200">
@@ -25,16 +23,13 @@
 <meta name="twitter:card" content="summary_large_image">
 <style>
   /* Press-kit layout on top of the game page's palette and chrome, as the other
-     two kits have it. Hand-made here for now; Tin Coffins' and Cozy Necromancy's
-     are generated in their game repos (tools/promo/build_presskit.py), and this
-     one should be too once there is key art, logos and a trailer to put in it. */
+     two kits have it. Hand-made here; theirs are generated in the game repos. */
   .press section { padding: 64px 0; }
   .press h2 { font-size: clamp(30px, 3.8vw, 42px); margin-bottom: 22px; }
   .press h3 { font-size: 21px; margin: 34px 0 14px; }
   .press .hero { min-height: 0; padding: 54px 0 64px; display: block; }
   .press .hero::after { display: none; }
   .press .hero .wrap { display: grid; grid-template-columns: 1.15fr .85fr; gap: 48px; align-items: center; }
-  .press .wordmark { font-size: clamp(56px, 7.5vw, 96px); }
   @media (max-width: 900px) { .press .hero .wrap { grid-template-columns: 1fr; } .press .hero .wrap { margin-top: 0; } }
   @media (max-width: 520px) { .press .btn { white-space: normal; text-align: center; padding: 12px 20px; } }
   .key-art { margin: 0; }
@@ -53,9 +48,6 @@
   .blurb { margin: 0 0 8px; padding: 16px 20px; background: var(--panel); border-left: 3px solid var(--edge-dim); font-size: 16px; }
   .label { font: 700 11.5px/1 var(--sans); letter-spacing: .16em; text-transform: uppercase; color: var(--faint); margin: 26px 0 10px; }
   .label:first-child { margin-top: 0; }
-  /* Not written yet: a dashed box saying what goes here. */
-  .tbd { border: 1px dashed #4a4b55; color: var(--faint); padding: 14px 18px; font-size: 14.5px; margin: 0 0 16px; }
-  .tbd b { color: var(--torch); font: 700 11px/1 var(--sans); letter-spacing: .16em; text-transform: uppercase; margin-right: 8px; }
   .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 18px; }
   @media (max-width: 420px) { .gallery { grid-template-columns: 1fr; } }
   .gallery figure { margin: 0; }
@@ -64,9 +56,8 @@
   .gallery .dl { display: block; margin-top: 3px; font: 700 12px/1.4 var(--sans); letter-spacing: .08em; text-transform: uppercase; }
   .gallery .dl a { margin-right: 12px; text-decoration: none; }
   .gallery .dl a:hover { text-decoration: underline; }
-  .slot { aspect-ratio: 16 / 9; display: grid; place-content: center; text-align: center; gap: 6px; border: 1px dashed #4a4b55; color: var(--faint); font-size: 13.5px; }
-  .slot b { font: 700 18px/1.1 var(--head); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
-  .slot.tall { aspect-ratio: auto; min-height: 100%; }
+  .gallery .tall img, .gallery .logo-fig img { object-fit: contain; }
+  .gallery .logo-fig img { padding: 18px; background: repeating-conic-gradient(#2a2b33 0 25%, #202128 0 50%) 0 0 / 18px 18px; }
   .note { color: var(--faint); font-size: 15px; max-width: 760px; }
   .press .trailer-frame { max-width: none; }
   .policy > * { max-width: 760px; }
@@ -104,26 +95,22 @@
     <div class="wrap">
       <div>
         <p class="eyebrow">Press kit</p>
-        <h1 id="title" class="wordmark"><span>False</span> <span>Edge</span></h1>
-        <hr class="edge-rule">
+        <h1 id="title" class="logo"><img src="/assets/img/fe-logo.webp" width="1200" height="417" alt="False Edge"></h1>
         <p class="lede" style="margin-top:24px">A co-op dungeon crawler where every cut is drawn and every blow is simulated.</p>
         <div class="btns">
-          <!-- Once the kit is built: false-edge-presskit.zip (all of files/) and files/false-edge-factsheet.md -->
-          <span class="btn btn-soon" aria-disabled="true">Download everything <small>SOON</small></span>
-          <span class="btn btn-soon" aria-disabled="true">Fact sheet <small>SOON</small></span>
+          <a class="btn btn-edge" href="false-edge-presskit.zip">Download everything (.zip, 16 MB)</a>
+          <a class="btn btn-plain" href="files/false-edge-factsheet.md">Fact sheet (.md)</a>
         </div>
         <ul class="chips">
-          <li class="now">Steam Early Access · date TBD</li>
-          <li>Price TBD</li>
+          <li class="now">Coming soon to Steam</li>
           <li>Windows · Linux</li>
           <li>1–4 players online</li>
         </ul>
       </div>
-      <!-- Key art goes here once there is some; until then the hero frame. -->
       <figure class="key-art">
-        <img src="img/01-skeleton-duel.webp" width="800" height="450"
-             alt="In-game: a fighter in a plumed hat takes a skeleton’s sword on his red cross shield in a stone hall.">
-        <figcaption>Every picture here is captured from the running game. Key art to come.</figcaption>
+        <img src="img/01-warden.webp" width="800" height="450"
+             alt="In-game: the Warden, a towering skeleton in dark armor, bears down on a fighter with sword and shield in a torchlit hall.">
+        <figcaption>Every picture here is captured from the running game.</figcaption>
       </figure>
     </div>
   </section>
@@ -134,15 +121,16 @@
       <dl class="facts">
         <dt>Developer</dt><dd>Nathaniel Voorhies, working as <a href="/">Hexmonger</a> (solo developer)</dd>
         <dt>Publisher</dt><dd>Hexmonger (self-published)</dd>
-        <dt>Release</dt><dd>Steam Early Access, date TBD</dd>
-        <dt>Price</dt><dd>TBD</dd>
+        <dt>Release</dt><dd>Coming soon to Steam, date to be announced</dd>
+        <dt>Price</dt><dd>To be announced</dd>
         <dt>Platforms</dt><dd>Windows and Linux / SteamOS (Steam)</dd>
-        <dt>Genre</dt><dd>Co-op action dungeon crawler (roguelike)</dd>
+        <dt>Genre</dt><dd>Co-op action dungeon crawler</dd>
         <dt>Players</dt><dd>1–4, online co-op through Steam</dd>
         <dt>Input</dt><dd>Keyboard and mouse; partial controller support</dd>
         <dt>Languages</dt><dd>English</dd>
+        <dt>Content</dt><dd>Blood and dismemberment</dd>
         <dt>Engine</dt><dd>Godot 4.6</dd>
-        <dt>Steam</dt><dd>TBD (the page isn’t public yet)</dd>
+        <dt>Steam</dt><dd><a href="https://store.steampowered.com/app/5493480/False_Edge/?utm_source=hexmonger.com&amp;utm_medium=website&amp;utm_campaign=false-edge-press&amp;utm_content=facts">store.steampowered.com/app/5493480</a></dd>
         <dt>Website</dt><dd><a href="../">hexmonger.com/false-edge</a></dd>
         <dt>Press contact</dt><dd><a href="mailto:press@hexmonger.com">press@hexmonger.com</a></dd>
       </dl>
@@ -150,31 +138,38 @@
       <div class="copy">
         <h2 id="facts-title">About the game</h2>
         <p class="label">In one sentence</p>
-        <p class="tbd"><b>To write</b>One sentence a writer can lift whole: what False Edge is and what is new about it.</p>
+        <p class="blurb">False Edge is a co-op dungeon crawler for one to four players in which every sword cut is drawn with the mouse and every blow is worked out by physics rather than animation.</p>
         <p class="label">Short description</p>
-        <!-- The Steam page's short description (dungeon-crawl steam/store_page.md), as a starting point. -->
-        <p class="blurb">A co-op dungeon crawler where every blow is simulated. Draw your cut across the enemy with the mouse, and the physics decides what it does: through a gambeson, off a shield, into the bone. Fight down through generated dungeons alone or with up to three friends online.</p>
+        <p class="blurb">A co-op dungeon crawler where every blow is simulated. Draw your cut across the enemy with the mouse and the physics decides what it does: through a gambeson, off a shield, into the bone. Fighter, wizard, cleric or rogue, alone or with up to three friends online.</p>
 
         <p class="label">Long description</p>
-        <p class="tbd"><b>To write</b>Four or five paragraphs: the drawn cut and the simulation, the party and co-op, the generated dungeon, the classes, Early Access and what comes after.</p>
+        <p>False Edge is a dungeon crawler with sword fighting built on physics, not animations. Your fighter has muscles, balance and a sword with weight. Drag the mouse across your enemy and that is the cut you throw: a backhand to the neck, a rising cut under the shield, a thrust from the feet. Where it lands, how fast and with which edge decides the wound.</p>
+        <p>Up to four players fight together online through Steam, talking on the built-in voice chat. A friend who falls can be dragged out of the fight and brought back on their feet. Playing alone, three hired men-at-arms go down with you.</p>
+        <p>An expedition is six floors and about half an hour, through masonry halls, winding caves and flooded sewers. The floors are made for who came down, and the fights, the loot and the danger follow how the run is going. At the bottom, the Warden waits. Endless mode has no last floor.</p>
+        <p>The dungeon crawl is what will be offered first, and it will keep growing. A story campaign set in the same world is in the works.</p>
 
         <h3>Features</h3>
-        <p class="tbd"><b>To write</b>Six bullets, each a bold claim and a line under it (the fight, co-op, the dungeon, the bestiary, classes and enchantments, the creator and the replay).</p>
+        <ul>
+          <li><b>Every cut is drawn.</b> Mail turns an edge, a gambeson soaks a club, and a shield splinters plank by plank.</li>
+          <li><b>Online co-op for up to four.</b> With voice chat, and hired men-at-arms for anyone playing alone.</li>
+          <li><b>A new dungeon every run.</b> Generated halls, caves and sewers, with levers, pressure plates, locks and traps.</li>
+          <li><b>Four classes.</b> The fighter fences, the wizard types spells as directional codes, the cleric heals and turns the dead, and the rogue climbs, picks locks and backstabs.</li>
+          <li><b>A full character creator.</b> The fights leave their marks: torn cloth, blood, scars.</li>
+          <li><b>Instant replay.</b> Every fight is recorded. Watch it again at full, half or quarter speed, from any angle.</li>
+        </ul>
       </div>
     </div>
   </section>
 
-  <!-- ============ Video ============
-       When the trailer is up, this takes the YouTube pattern from
-       cozy-necromancy/press/index.html (srcdoc poster, nothing loaded until play). -->
+  <!-- ============ Video ============ -->
   <section id="video" aria-labelledby="video-title">
     <div class="wrap">
       <h2 id="video-title">Trailer</h2>
-      <div class="trailer-frame placeholder">
+      <a class="trailer-frame poster" href="https://store.steampowered.com/app/5493480/False_Edge/?utm_source=hexmonger.com&amp;utm_medium=website&amp;utm_campaign=false-edge-press&amp;utm_content=trailer">
         <img src="/assets/img/fe-trailer.webp" width="1280" height="720" loading="lazy" alt="">
-        <div class="card"><span>Early Access trailer</span><b>Coming soon</b></div>
-      </div>
-      <p class="note" style="margin-top:14px">The trailer will be here and on YouTube, with the 1080p master on request.</p>
+        <span class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5Z"/></svg><b>Watch the trailer on Steam</b></span>
+      </a>
+      <p class="note" style="margin-top:14px">92 seconds, on the Steam page. For the 1080p master, email <a href="mailto:press@hexmonger.com?subject=False%20Edge%20video">press@hexmonger.com</a>. It was cut before the rogue joined the game.</p>
     </div>
   </section>
 
@@ -182,30 +177,39 @@
   <section class="band" id="media" aria-labelledby="media-title">
     <div class="wrap">
       <h2 id="media-title">Screenshots</h2>
-      <p class="note">1920×1080, captured from the running game, the same set as the Steam page. No watermarks or logos: crop them freely.</p>
+      <p class="note">1920×1080 JPEG, captured from the running game. All but the two with the HUD are from a camera set low beside the fight. No watermarks or logos: crop them freely.</p>
       <div class="gallery">
-      <figure><a href="files/screenshots/false-edge-01-skeleton-duel.jpg"><img src="img/01-skeleton-duel.webp" width="800" height="450" loading="lazy" alt="Screenshot: The fighter, a man-at-arms behind him, against a skeleton"></a><figcaption>The fighter, a man-at-arms behind him, against a skeleton<span class="dl"><a href="files/screenshots/false-edge-01-skeleton-duel.jpg" download>JPEG 1920×1080</a></span></figcaption></figure>
-      <figure><a href="files/screenshots/false-edge-02-orc-band-hud.jpg"><img src="img/02-orc-band-hud.webp" width="800" height="450" loading="lazy" alt="Screenshot: The game as played: the HUD, the target’s bar and the injury feed, the gates shut on an orc band"></a><figcaption>The game as played: the HUD, the target’s bar and the injury feed, the gates shut on an orc band<span class="dl"><a href="files/screenshots/false-edge-02-orc-band-hud.jpg" download>JPEG 1920×1080</a></span></figcaption></figure>
-      <figure><a href="files/screenshots/false-edge-03-orc-band.jpg"><img src="img/03-orc-band.webp" width="800" height="450" loading="lazy" alt="Screenshot: The party against an orc band"></a><figcaption>The party against an orc band<span class="dl"><a href="files/screenshots/false-edge-03-orc-band.jpg" download>JPEG 1920×1080</a></span></figcaption></figure>
-      <figure><a href="files/screenshots/false-edge-04-wizard-sleep.jpg"><img src="img/04-wizard-sleep.webp" width="800" height="450" loading="lazy" alt="Screenshot: The wizard, a cutthroat down under the sleep spell"></a><figcaption>The wizard, a cutthroat down under the sleep spell<span class="dl"><a href="files/screenshots/false-edge-04-wizard-sleep.jpg" download>JPEG 1920×1080</a></span></figcaption></figure>
-      <figure><a href="files/screenshots/false-edge-05-minotaur.jpg"><img src="img/05-minotaur.webp" width="800" height="450" loading="lazy" alt="Screenshot: A minotaur’s axe over the fighter"></a><figcaption>A minotaur’s axe over the fighter<span class="dl"><a href="files/screenshots/false-edge-05-minotaur.jpg" download>JPEG 1920×1080</a></span></figcaption></figure>
-      <figure><a href="files/screenshots/false-edge-06-sunken-court.jpg"><img src="img/06-sunken-court.webp" width="800" height="450" loading="lazy" alt="Screenshot: The Sunken Court, one of the dungeon’s set rooms, mid-melee"></a><figcaption>The Sunken Court, one of the dungeon’s set rooms, mid-melee<span class="dl"><a href="files/screenshots/false-edge-06-sunken-court.jpg" download>JPEG 1920×1080</a></span></figcaption></figure>
-      <figure><a href="files/screenshots/false-edge-07-aftermath.jpg"><img src="img/07-aftermath.webp" width="800" height="450" loading="lazy" alt="Screenshot: An orc fight, blood on the floor"></a><figcaption>An orc fight, blood on the floor<span class="dl"><a href="files/screenshots/false-edge-07-aftermath.jpg" download>JPEG 1920×1080</a></span></figcaption></figure>
-      <figure><a href="files/screenshots/false-edge-08-wizard-slimes.jpg"><img src="img/08-wizard-slimes.webp" width="800" height="450" loading="lazy" alt="Screenshot: The wizard among slimes in the deep brickwork"></a><figcaption>The wizard among slimes in the deep brickwork<span class="dl"><a href="files/screenshots/false-edge-08-wizard-slimes.jpg" download>JPEG 1920×1080</a></span></figcaption></figure>
-      <figure><a href="files/screenshots/false-edge-09-skeleton-melee.jpg"><img src="img/09-skeleton-melee.webp" width="800" height="450" loading="lazy" alt="Screenshot: The party against three skeletons"></a><figcaption>The party against three skeletons<span class="dl"><a href="files/screenshots/false-edge-09-skeleton-melee.jpg" download>JPEG 1920×1080</a></span></figcaption></figure>
-      <figure><a href="files/screenshots/false-edge-10-creator-cleric.jpg"><img src="img/10-creator-cleric.webp" width="800" height="450" loading="lazy" alt="Screenshot: The character creator: a cleric in tabard and coif"></a><figcaption>The character creator: a cleric in tabard and coif<span class="dl"><a href="files/screenshots/false-edge-10-creator-cleric.jpg" download>JPEG 1920×1080</a></span></figcaption></figure>
-      <figure><a href="files/screenshots/false-edge-11-creator-face.jpg"><img src="img/11-creator-face.webp" width="800" height="450" loading="lazy" alt="Screenshot: The character creator, close on a face"></a><figcaption>The character creator, close on a face<span class="dl"><a href="files/screenshots/false-edge-11-creator-face.jpg" download>JPEG 1920×1080</a></span></figcaption></figure>
+      <figure><a href="files/screenshots/false-edge-01-warden.jpg"><img src="img/01-warden.webp" width="800" height="450" loading="lazy" alt="The fighter against the Warden, who waits on the last floor"></a><figcaption>The fighter against the Warden, who waits on the last floor<span class="dl"><a href="files/screenshots/false-edge-01-warden.jpg" download>JPEG 1920×1080</a></span></figcaption></figure>
+      <figure><a href="files/screenshots/false-edge-02-wizard-shield.jpg"><img src="img/02-wizard-shield.webp" width="800" height="450" loading="lazy" alt="The wizard inside the ward, an orc on either side"></a><figcaption>The wizard inside the ward, an orc on either side<span class="dl"><a href="files/screenshots/false-edge-02-wizard-shield.jpg" download>JPEG 1920×1080</a></span></figcaption></figure>
+      <figure><a href="files/screenshots/false-edge-03-cleric-heal.jpg"><img src="img/03-cleric-heal.webp" width="800" height="450" loading="lazy" alt="The cleric’s circle of healing"></a><figcaption>The cleric’s circle of healing<span class="dl"><a href="files/screenshots/false-edge-03-cleric-heal.jpg" download>JPEG 1920×1080</a></span></figcaption></figure>
+      <figure><a href="files/screenshots/false-edge-04-orc-band.jpg"><img src="img/04-orc-band.webp" width="800" height="450" loading="lazy" alt="The fighter in an orc band"></a><figcaption>The fighter in an orc band<span class="dl"><a href="files/screenshots/false-edge-04-orc-band.jpg" download>JPEG 1920×1080</a></span></figcaption></figure>
+      <figure><a href="files/screenshots/false-edge-05-hud-cleric-heal.jpg"><img src="img/05-hud-cleric-heal.webp" width="800" height="450" loading="lazy" alt="As played, with the HUD: the cleric heals the party"></a><figcaption>As played, with the HUD: the cleric heals the party<span class="dl"><a href="files/screenshots/false-edge-05-hud-cleric-heal.jpg" download>JPEG 1920×1080</a></span></figcaption></figure>
+      <figure><a href="files/screenshots/false-edge-06-rogue.jpg"><img src="img/06-rogue.webp" width="800" height="450" loading="lazy" alt="The rogue and the men-at-arms against cutthroats"></a><figcaption>The rogue and the men-at-arms against cutthroats<span class="dl"><a href="files/screenshots/false-edge-06-rogue.jpg" download>JPEG 1920×1080</a></span></figcaption></figure>
+      <figure><a href="files/screenshots/false-edge-07-wizard-sleep.jpg"><img src="img/07-wizard-sleep.webp" width="800" height="450" loading="lazy" alt="The wizard’s sleep drops goblins in the caves"></a><figcaption>The wizard’s sleep drops goblins in the caves<span class="dl"><a href="files/screenshots/false-edge-07-wizard-sleep.jpg" download>JPEG 1920×1080</a></span></figcaption></figure>
+      <figure><a href="files/screenshots/false-edge-08-hud-wizard-shield.jpg"><img src="img/08-hud-wizard-shield.webp" width="800" height="450" loading="lazy" alt="As played, with the HUD: the wizard’s ward"></a><figcaption>As played, with the HUD: the wizard’s ward<span class="dl"><a href="files/screenshots/false-edge-08-hud-wizard-shield.jpg" download>JPEG 1920×1080</a></span></figcaption></figure>
+      <figure><a href="files/screenshots/false-edge-09-warden-cave.jpg"><img src="img/09-warden-cave.webp" width="800" height="450" loading="lazy" alt="The Warden over a fallen fighter in the caves"></a><figcaption>The Warden over a fallen fighter in the caves<span class="dl"><a href="files/screenshots/false-edge-09-warden-cave.jpg" download>JPEG 1920×1080</a></span></figcaption></figure>
+      <figure><a href="files/screenshots/false-edge-10-cleric-sewers.jpg"><img src="img/10-cleric-sewers.webp" width="800" height="450" loading="lazy" alt="The cleric and the men-at-arms in the sewers"></a><figcaption>The cleric and the men-at-arms in the sewers<span class="dl"><a href="files/screenshots/false-edge-10-cleric-sewers.jpg" download>JPEG 1920×1080</a></span></figcaption></figure>
+      <figure><a href="files/screenshots/false-edge-11-wizard-bridge.jpg"><img src="img/11-wizard-bridge.webp" width="800" height="450" loading="lazy" alt="The wizard’s bridge of force over a flooded pit"></a><figcaption>The wizard’s bridge of force over a flooded pit<span class="dl"><a href="files/screenshots/false-edge-11-wizard-bridge.jpg" download>JPEG 1920×1080</a></span></figcaption></figure>
+      <figure><a href="files/screenshots/false-edge-12-caves.jpg"><img src="img/12-caves.webp" width="800" height="450" loading="lazy" alt="The party against goblins in the caves"></a><figcaption>The party against goblins in the caves<span class="dl"><a href="files/screenshots/false-edge-12-caves.jpg" download>JPEG 1920×1080</a></span></figcaption></figure>
+      <figure><a href="files/screenshots/false-edge-13-warden-maul.jpg"><img src="img/13-warden-maul.webp" width="800" height="450" loading="lazy" alt="The Warden’s maul against the fighter’s shield"></a><figcaption>The Warden’s maul against the fighter’s shield<span class="dl"><a href="files/screenshots/false-edge-13-warden-maul.jpg" download>JPEG 1920×1080</a></span></figcaption></figure>
+      <figure><a href="files/screenshots/false-edge-14-creator-face.jpg"><img src="img/14-creator-face.webp" width="800" height="450" loading="lazy" alt="The character creator"></a><figcaption>The character creator<span class="dl"><a href="files/screenshots/false-edge-14-creator-face.jpg" download>JPEG 1920×1080</a></span></figcaption></figure>
+      <figure><a href="files/screenshots/false-edge-15-creator.jpg"><img src="img/15-creator.webp" width="800" height="450" loading="lazy" alt="The character creator, another face"></a><figcaption>The character creator, another face<span class="dl"><a href="files/screenshots/false-edge-15-creator.jpg" download>JPEG 1920×1080</a></span></figcaption></figure>
       </div>
 
-      <h3>4K stills</h3>
-      <p class="note">To come: the strongest of these captured again at 3840×2160.</p>
-
       <h3>Logo, icon and key art</h3>
-      <p class="note">To come. The Steam capsules made so far are placeholders (a screenshot with the name set on it), so the kit leaves them out.</p>
+      <p class="note">The logos are transparent PNG. The key art is a 4K frame of the game.</p>
       <div class="gallery">
-        <div class="slot"><b>Logo</b>transparent PNG</div>
-        <div class="slot"><b>Key art</b>16:9 and 1:1</div>
-        <div class="slot"><b>Steam capsules</b>header, main, vertical, library</div>
+      <figure class="logo-fig"><a href="files/logo/false-edge-logo-stacked.png"><img src="img/false-edge-logo-stacked.webp" width="600" height="209" loading="lazy" alt="Logo, two lines"></a><figcaption>Logo, two lines<span class="dl"><a href="files/logo/false-edge-logo-stacked.png" download>PNG 1778×618</a></span></figcaption></figure>
+      <figure class="logo-fig"><a href="files/logo/false-edge-logo.png"><img src="img/false-edge-logo.webp" width="600" height="72" loading="lazy" alt="Logo, one line"></a><figcaption>Logo, one line<span class="dl"><a href="files/logo/false-edge-logo.png" download>PNG 3341×400</a></span></figcaption></figure>
+      <figure class="logo-fig"><a href="files/logo/false-edge-mark.png"><img src="img/false-edge-mark.webp" width="430" height="613" loading="lazy" alt="Mark"></a><figcaption>Mark<span class="dl"><a href="files/logo/false-edge-mark.png" download>PNG 430×613</a></span></figcaption></figure>
+      <figure class="logo-fig"><a href="files/logo/false-edge-icon-512.png"><img src="img/false-edge-icon-512.webp" width="512" height="512" loading="lazy" alt="Icon"></a><figcaption>Icon<span class="dl"><a href="files/logo/false-edge-icon-512.png" download>PNG 512×512</a></span></figcaption></figure>
+      <figure><a href="files/key-art/false-edge-key-art-logo.jpg"><img src="img/false-edge-key-art-logo.webp" width="600" height="338" loading="lazy" alt="Key art with the logo"></a><figcaption>Key art with the logo<span class="dl"><a href="files/key-art/false-edge-key-art-logo.jpg" download>JPEG 3840×2160</a></span></figcaption></figure>
+      <figure><a href="files/key-art/false-edge-key-art.jpg"><img src="img/false-edge-key-art.webp" width="600" height="338" loading="lazy" alt="Key art, no logo"></a><figcaption>Key art, no logo<span class="dl"><a href="files/key-art/false-edge-key-art.jpg" download>JPEG 3840×2160</a></span></figcaption></figure>
+      <figure><a href="files/steam/false-edge-steam-header-capsule.png"><img src="img/false-edge-steam-header-capsule.webp" width="600" height="280" loading="lazy" alt="Steam header capsule"></a><figcaption>Steam header capsule<span class="dl"><a href="files/steam/false-edge-steam-header-capsule.png" download>PNG 920×430</a></span></figcaption></figure>
+      <figure><a href="files/steam/false-edge-steam-main-capsule.png"><img src="img/false-edge-steam-main-capsule.webp" width="600" height="344" loading="lazy" alt="Steam main capsule"></a><figcaption>Steam main capsule<span class="dl"><a href="files/steam/false-edge-steam-main-capsule.png" download>PNG 1232×706</a></span></figcaption></figure>
+      <figure class="tall"><a href="files/steam/false-edge-steam-vertical-capsule.png"><img src="img/false-edge-steam-vertical-capsule.webp" width="600" height="719" loading="lazy" alt="Steam vertical capsule"></a><figcaption>Steam vertical capsule<span class="dl"><a href="files/steam/false-edge-steam-vertical-capsule.png" download>PNG 748×896</a></span></figcaption></figure>
+      <figure class="tall"><a href="files/steam/false-edge-steam-library-capsule.png"><img src="img/false-edge-steam-library-capsule.webp" width="600" height="900" loading="lazy" alt="Steam library capsule"></a><figcaption>Steam library capsule<span class="dl"><a href="files/steam/false-edge-steam-library-capsule.png" download>PNG 600×900</a></span></figcaption></figure>
+      <figure><a href="files/steam/false-edge-steam-library-hero.jpg"><img src="img/false-edge-steam-library-hero.webp" width="600" height="194" loading="lazy" alt="Steam library hero, no text"></a><figcaption>Steam library hero, no text<span class="dl"><a href="files/steam/false-edge-steam-library-hero.jpg" download>JPEG 3840×1240</a></span></figcaption></figure>
       </div>
     </div>
   </section>
@@ -214,23 +218,23 @@
   <section id="keys" aria-labelledby="keys-title">
     <div class="wrap copy policy">
       <h2 id="keys-title">Keys, streaming and video</h2>
-      <p><b>Steam keys</b> go to press, streamers and video creators once Early Access opens. Email <a href="mailto:press@hexmonger.com?subject=False%20Edge%20key%20request">press@hexmonger.com</a> with a link to your outlet or channel.</p>
-      <p><b>Streaming and monetization:</b> you are welcome to stream, record and monetize video of False Edge on any platform, and you do not need to ask first. Screenshots from this kit may be used in coverage of the game.</p>
+      <p><b>Steam keys</b> go to press, streamers and video creators once they are ready. Email <a href="mailto:press@hexmonger.com?subject=False%20Edge%20key%20request">press@hexmonger.com</a> with a link to your outlet or channel.</p>
+      <p><b>Streaming and monetization:</b> you are welcome to stream, record and monetize video of False Edge on any platform, and you do not need to ask first. Screenshots and art from this kit may be used in coverage of the game. We’d appreciate a link to the Steam page.</p>
     </div>
   </section>
 
-  <!-- ============ Credits ============
-       To fill in with the user: the engine and the NCV Swordfight addon, the
-       3D art (Synty POLYGON Dungeon, KayKit, JustCreate's Stylized Fantasy
-       Bundle — check each licence's credit wording), music and sound, fonts. -->
+  <!-- ============ Credits ============ -->
   <section class="band" id="credits" aria-labelledby="credits-title">
     <div class="wrap copy">
       <h2 id="credits-title">Credits</h2>
       <ul>
         <li>Design and programming: Nathaniel Voorhies</li>
+        <li>3D art: JustCreate (Stylized Fantasy Bundle), Synty Studios (POLYGON Dungeon, POLYGON Goblin War Camp), Quaternius, Kay Lousberg (KayKit), CDmir and rubberduck (OpenGameArt)</li>
+        <li>The hounds: “Animated Cerberus” by Botanic, from OpenGameArt (CC-BY 3.0)</li>
+        <li>Sound: Ovani Sound and the Sonniss GDC Game Audio Bundles</li>
+        <li>Font: EB Garamond by Georg Duffner</li>
         <li>Engine: Godot 4</li>
       </ul>
-      <p class="tbd"><b>To write</b>3D art, animation, music, sound and fonts.</p>
     </div>
   </section>
 
@@ -243,9 +247,8 @@
         <dt>Founder</dt><dd>Nathaniel Voorhies, solo developer</dd>
         <dt>Business</dt><dd>Sole proprietorship: Nathaniel Voorhies, doing business as Hexmonger</dd>
         <dt>Based in</dt><dd>San Mateo County, California, USA</dd>
-        <dt>Games</dt><dd><a href="/castles-in-the-sand/">Castles in the Sand</a>, a cozy beach-building game with real water, out now on iPhone and iPad<br><a href="/cozy-necromancy/">Cozy Necromancy</a>, a cozy mystery RPG with no combat<br><a href="/tin-coffins/">Tin Coffins</a>, a cel-shaded mech roguelite shooter<br><a href="../">False Edge</a>, a co-op dungeon crawler, in development</dd>
+        <dt>Games</dt><dd><a href="/castles-in-the-sand/">Castles in the Sand</a>, a cozy beach-building game with real water, out now on iPhone and iPad<br><a href="/cozy-necromancy/">Cozy Necromancy</a>, a cozy mystery RPG with no combat, out now on Steam<br><a href="/tin-coffins/">Tin Coffins</a>, a cel-shaded mech roguelite shooter, out now on Steam<br><a href="../">False Edge</a>, a co-op dungeon crawler, coming soon to Steam<br><a href="/goblin-hunt/">Goblin Hunt</a>, a pen-and-ink fantasy RPG, in development</dd>
       </dl>
-      <p class="tbd"><b>To write</b>A paragraph on False Edge’s history: when it started, the sword-fighting simulation under it, and the story campaign set in the same world.</p>
     </div>
   </section>
 
@@ -259,6 +262,7 @@
       </div>
       <ul class="contact-list">
         <li><a href="mailto:press@hexmonger.com">press@hexmonger.com</a></li>
+        <li><a href="https://store.steampowered.com/app/5493480/False_Edge/?utm_source=hexmonger.com&amp;utm_medium=website&amp;utm_campaign=false-edge-press&amp;utm_content=contact">False Edge on Steam</a></li>
         <li><a href="https://www.youtube.com/@hexmonger">youtube.com/@hexmonger</a></li>
         <li><a href="/">hexmonger.com</a></li>
       </ul>
@@ -277,6 +281,7 @@
       <h4>Press</h4>
       <ul>
         <li><a href="mailto:press@hexmonger.com">press@hexmonger.com</a></li>
+        <li><a href="false-edge-presskit.zip">Download the kit</a></li>
         <li><a href="/press-kit/">All Hexmonger press kits</a></li>
       </ul>
     </div>

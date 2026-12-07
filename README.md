@@ -16,15 +16,15 @@ store reviewers saw. This site only links to them.
 
 | path | what it is |
 | --- | --- |
-| `index.html` | the home page: the games in order (Tin Coffins as the hero, then Cozy Necromancy and Castles in the Sand side by side with their pictures, then Goblin Hunt in the workshop), studio, contact |
+| `index.html` | the home page: the games in order (Tin Coffins as the hero, then False Edge, Cozy Necromancy and Castles in the Sand side by side with their pictures, then Goblin Hunt in the workshop), studio, contact |
 | `castles-in-the-sand/index.html` | the Castles in the Sand page, styled like the game (`assets/castles.css`) |
 | `goblin-hunt/index.html` | the Goblin Hunt page, set like an old printed rulebook (`assets/goblin-hunt.css`) |
 | `tin-coffins/index.html` | the Tin Coffins page, dressed like the game's briefing terminal (`assets/tin-coffins.css`) |
 | `tin-coffins/press/` | the Tin Coffins press kit: the page, thumbnails, every download in `files/` and the zip (~60 MB). **Generated** in nvoorhies/robot-fps (`tools/promo/build_presskit.py`) |
 | `cozy-necromancy/press/` | the Cozy Necromancy press kit, laid out the same way (~85 MB, the zip 43 MB). **Generated** in nvoorhies/cute-fantasy (`tools/promo/build_presskit.py`) |
-| `false-edge/index.html` | the False Edge page (dungeon-crawl, nvoorhies/dungeon-crawl), dressed like the game's capsules: dark stone, EB Garamond capitals and the teal blade-edge rule (`assets/false-edge.css`). **Not announced yet**: `noindex`, not in `sitemap.xml`, not linked from the home page or the press page, the Steam buttons are "soon" placeholders and the trailer is a still. Its copy follows dungeon-crawl `steam/store_page.md` |
-| `false-edge/press/` | the False Edge press kit, a skeleton hand-made here: the facts, the screenshots (`files/screenshots/`, with WebP thumbnails in `img/`), and dashed *To write* boxes and slots for what isn't there yet (descriptions, key art, logos, trailer, credits, zip, fact sheet). Once those exist it should be generated in dungeon-crawl like the other two kits |
-| `dust-devils/index.html` | the Dust Devils page (nvoorhies/dust-devils), dressed like its Steam art: desert sand, the game's dark ink outline and the logo's orange letters in Kenney Bold (`assets/dust-devils.css`); three silent loops from the game in `assets/video/`. **Not announced yet**, as False Edge: `noindex`, not in `sitemap.xml`, not linked from the home page or the press page, and the Steam buttons are "soon" placeholders until app 5771950 is public. Its copy follows dust-devils `store/text/store_page.md` |
+| `false-edge/index.html` | the False Edge page (nvoorhies/dungeon-crawl): dark stone, EB Garamond and the logo's teal blade edge (`assets/false-edge.css`). Its copy follows the live Steam page. It says only "coming soon": whether the game launches in Early Access is undecided |
+| `false-edge/press/` | the False Edge press kit, hand-made here: the page, thumbnails, every download in `files/` and the zip (16 MB) of `files/`. Change `files/` and the zip has to be made again |
+| `dust-devils/index.html` | the Dust Devils page (nvoorhies/dust-devils), dressed like its Steam art: desert sand, the game's dark ink outline and the logo's orange letters in Kenney Bold (`assets/dust-devils.css`); three silent loops from the game in `assets/video/`. **Not announced yet**: `noindex`, not in `sitemap.xml`, not linked from the home page or the press page, and the Steam buttons are "soon" placeholders until app 5771950 is public. Its copy follows dust-devils `store/text/store_page.md` |
 | `press-kit/index.html` | the studio's press page: the kits there are, studio facts and the press address. Linked from the home page's contact section and footer |
 | `blog/` | the blog: an index, a feed, and a folder per post. **Generated** by `blog-editor/` — edit posts there, not here |
 | `404.html` | the not-found page (Pages serves it for any missing path) |
@@ -65,13 +65,12 @@ failing check does not deploy.
   Apple redirects to the visitor's own storefront. The Castles page also
   carries an `apple-itunes-app` meta tag, which puts Safari's Smart App
   Banner (Get / Open) on top of the page on iPhone and iPad.
-- **The Steam pages** — Cozy Necromancy (`app/5349910`) and Tin Coffins
-  (`app/4943260`) are up on Steam as "coming soon", and each game's page
-  asks for a wishlist in four places: the nav button, the hero, the
-  closing section and the footer. The home page links them too, as "Play
-  the demo on Steam" (both games have a demo up, and carry a *Demo
-  available* tag there): Tin Coffins from the hero, Cozy Necromancy from
-  its section below it, and both from the *Elsewhere* list. Every one of
+- **The Steam pages** — Cozy Necromancy (`app/5349910`) came out on Steam
+  on October 30, 2026 and Tin Coffins (`app/4943260`) on December 7, 2026.
+  Each game's page says "Buy on Steam" in four places: the nav button, the
+  hero, the closing section and the footer. The home page says it too, for
+  Tin Coffins in the hero and Cozy Necromancy in its section below, and
+  links both from the *Elsewhere* list. Only Tin Coffins has a demo up. Every one of
   those links carries UTM tags
   (`utm_source=hexmonger.com&utm_medium=website`, `utm_campaign` = the page,
   `utm_content` = where on it: `nav`, `hero`, `closing`, `footer`,
@@ -81,6 +80,9 @@ failing check does not deploy.
   "Wishlist on Steam" to "Buy on Steam" (or "Play on Steam"), retitle the
   closing section, drop "In development", and add an `Offer` to the page's
   JSON-LD.
+- **False Edge on Steam** (`app/5493480`) — up as "coming soon" since
+  December 2026, so its links say "Wishlist on Steam", in the same places and
+  with the same UTM tags. Its trailer is only on Steam: the posters link there.
 - **The trailers** — the Castles and Cozy Necromancy pages play theirs from
   YouTube, but load nothing from YouTube until someone presses play (each
   iframe's `srcdoc` is a local poster). To change a video, change its ID in

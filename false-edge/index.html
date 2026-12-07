@@ -4,11 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "c70e203b565e403fb495942f9dd584ec"}'></script><!-- End Cloudflare Web Analytics -->
-<!-- Not announced yet: no link from the home page, not in sitemap.xml, and kept
-     out of search until the Steam page is public. Drop this line at the reveal. -->
-<meta name="robots" content="noindex">
 <title>False Edge — a co-op dungeon crawler where every cut is drawn</title>
-<meta name="description" content="False Edge is a co-op dungeon crawler with sword fighting built on physics, not animations. Draw your cut across the enemy with the mouse and the simulation decides the wound. Fight down through generated dungeons alone or with up to three friends online. Coming to Steam Early Access for Windows and Linux.">
+<meta name="description" content="False Edge is a co-op dungeon crawler with sword fighting built on physics, not animations. Draw your cut across the enemy with the mouse and the simulation decides the wound. Fighter, wizard, cleric or rogue, alone or with up to three friends online. Coming to Steam for Windows and Linux — wishlist it now.">
 <link rel="canonical" href="https://hexmonger.com/false-edge/">
 <meta name="theme-color" content="#0c0d11">
 <link rel="icon" href="/assets/img/hexmonger-mark.svg" type="image/svg+xml">
@@ -19,14 +16,13 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Hexmonger">
 <meta property="og:title" content="False Edge — every cut is drawn">
-<meta property="og:description" content="A co-op dungeon crawler where every blow is simulated. Up to four players online. Coming to Steam Early Access.">
+<meta property="og:description" content="A co-op dungeon crawler where every blow is simulated. Up to four players online. Coming soon to Steam.">
 <meta property="og:url" content="https://hexmonger.com/false-edge/">
 <meta property="og:image" content="https://hexmonger.com/assets/img/fe-og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 
-<!-- Add "sameAs": ["https://store.steampowered.com/app/5493480/…/"] once the Steam page is public. -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -37,6 +33,7 @@
   "genre": ["Action", "Roguelike", "Dungeon Crawler"],
   "gamePlatform": ["Windows", "Linux"],
   "numberOfPlayers": { "@type": "QuantitativeValue", "minValue": 1, "maxValue": 4 },
+  "sameAs": ["https://store.steampowered.com/app/5493480/False_Edge/"],
   "publisher": { "@type": "Organization", "name": "Hexmonger", "url": "https://hexmonger.com/" }
 }
 </script>
@@ -56,8 +53,7 @@
       <a class="opt" href="#dungeon">The dungeon</a>
       <a class="opt" href="#classes">Classes</a>
       <a class="opt" href="press/">Press</a>
-      <!-- At the reveal: <a class="nav-cta" href="https://store.steampowered.com/app/5493480/False_Edge/?utm_source=hexmonger.com&amp;utm_medium=website&amp;utm_campaign=false-edge&amp;utm_content=nav">Wishlist on Steam</a> -->
-      <span class="nav-cta" aria-disabled="true">Steam soon</span>
+      <a class="nav-cta" href="https://store.steampowered.com/app/5493480/False_Edge/?utm_source=hexmonger.com&amp;utm_medium=website&amp;utm_campaign=false-edge&amp;utm_content=nav">Wishlist on Steam</a>
     </nav>
   </div>
 </header>
@@ -70,22 +66,20 @@
       <img src="/assets/img/fe-hero.webp" width="1920" height="1080"
            srcset="/assets/img/fe-hero-960.webp 960w, /assets/img/fe-hero.webp 1920w"
            sizes="100vw" fetchpriority="high"
-           alt="In-game, low and close in a stone hall: a fighter in a plumed hat and long coat takes a skeleton’s sword on his red cross shield as the skeleton raises its own shield to strike, a man-at-arms behind them and a portcullis in the wall.">
+           alt="In-game, in a torchlit stone hall: the Warden, a towering skeleton in dark armor, bears down on a bearded fighter in a striped doublet, who holds it off with shield and sword.">
     </figure>
     <div class="wrap">
       <div class="hero-copy">
         <p class="eyebrow">A co-op dungeon crawler</p>
-        <h1 id="title" class="wordmark"><span>False</span> <span>Edge</span></h1>
-        <hr class="edge-rule">
+        <h1 id="title" class="logo"><img src="/assets/img/fe-logo.webp" width="1200" height="417" alt="False Edge"></h1>
         <p class="tagline">Every cut is drawn</p>
         <p class="lede">Sword fighting built on physics, not animations. Drag the mouse across your enemy, and that is the cut you throw.</p>
-        <p class="sub">Where it lands, how fast and with which edge decides the wound. Fight down through generated dungeons alone, or with up to three friends online.</p>
+        <p class="sub">Where it lands, how fast and with which edge decides the wound. Fight down to the Warden alone, or with up to three friends online.</p>
         <div class="btns">
-          <!-- At the reveal: <a class="btn btn-edge" href="https://store.steampowered.com/app/5493480/False_Edge/?utm_source=hexmonger.com&amp;utm_medium=website&amp;utm_campaign=false-edge&amp;utm_content=hero">Wishlist on Steam</a> -->
-          <span class="btn btn-soon" aria-disabled="true">Wishlist on Steam <small>SOON</small></span>
+          <a class="btn btn-edge" href="https://store.steampowered.com/app/5493480/False_Edge/?utm_source=hexmonger.com&amp;utm_medium=website&amp;utm_campaign=false-edge&amp;utm_content=hero">Wishlist on Steam</a>
         </div>
         <ul class="chips">
-          <li class="now">Coming to Steam Early Access</li>
+          <li class="now">Coming soon to Steam</li>
           <li>1–4 players online</li>
           <li>Windows · Linux</li>
         </ul>
@@ -94,24 +88,20 @@
     <p class="hero-caption">Captured from the game.</p>
   </section>
 
-  <!-- ============ Trailer (placeholder) ============
-       There is no trailer yet (dungeon-crawl steam/trailer.md is the plan).
-       When there is, replace this .trailer-frame with the YouTube pattern from
-       cozy-necromancy/index.html: an iframe whose srcdoc is a local poster
-       (/assets/img/fe-trailer.webp, re-exported from the trailer's thumbnail),
-       so nothing loads from YouTube until someone presses play. -->
+  <!-- ============ Trailer ============
+       The trailer is only on Steam, so the poster links there. If it goes up on
+       YouTube, use the iframe from cozy-necromancy/index.html in its place. -->
   <section class="trailer" aria-label="Trailer">
     <div class="wrap">
-      <div class="trailer-frame placeholder">
+      <a class="trailer-frame poster" href="https://store.steampowered.com/app/5493480/False_Edge/?utm_source=hexmonger.com&amp;utm_medium=website&amp;utm_campaign=false-edge&amp;utm_content=trailer">
         <img src="/assets/img/fe-trailer.webp" width="1280" height="720" loading="lazy" alt="">
-        <div class="card"><span>Early Access trailer</span><b>Coming soon</b></div>
-      </div>
+        <span class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5Z"/></svg><b>Watch the trailer on Steam</b></span>
+      </a>
     </div>
   </section>
 
   <!-- ============ The fight ============
-       Copy here and below is drawn from dungeon-crawl steam/store_page.md
-       (Claude's draft for the Steam page): keep the two saying the same. -->
+       The copy follows the Steam page: keep the two saying the same. -->
   <section id="fight" aria-labelledby="fight-title">
     <div class="wrap">
       <div class="intro">
@@ -122,21 +112,22 @@
       </div>
       <div class="shots">
         <figure class="shot wide">
+          <img src="/assets/img/fe-maul.webp" width="1400" height="788" loading="lazy"
+               alt="In-game: the Warden, a skeleton in dark armor twice the fighter’s bulk, raises a great maul as the fighter crouches behind a red shield with a white cross.">
+          <figcaption>The Warden’s maul against a shield.</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="/assets/img/fe-orcs.webp" width="1400" height="788" loading="lazy"
+               alt="In-game: the fighter stands with sword and shield between two orcs carrying wooden shields, in a torchlit timbered hall.">
+          <figcaption>One fighter, and an orc on either side.</figcaption>
+        </figure>
+        <figure class="shot">
           <img src="/assets/img/fe-hud.webp" width="1400" height="788" loading="lazy"
-               alt="In-game, from the game’s own camera with the HUD on: the party fights an orc band in a flagstone hall with the gates shut, the target’s health bar at the top, and an injury feed down the right listing broken bones and a lodged blade.">
-          <figcaption>As played: the gates shut behind you, and the injury feed counts what each blow broke.</figcaption>
-        </figure>
-        <figure class="shot">
-          <img src="/assets/img/fe-minotaur.webp" width="1400" height="788" loading="lazy"
-               alt="In-game, low and close: a minotaur raises a great axe over its head above a fighter on the flagstones.">
-          <figcaption>A minotaur’s axe, coming down.</figcaption>
-        </figure>
-        <figure class="shot">
-          <img src="/assets/img/fe-aftermath.webp" width="1400" height="788" loading="lazy"
-               alt="In-game: a crowded melee with orcs among the party, blood spattered across the flagstones under a wall torch.">
-          <figcaption>The floor remembers the fight.</figcaption>
+               alt="In-game, from the game’s own camera with the HUD on: a teal circle of healing spreads round the cleric and two men-at-arms, with prayers, health bars and an injury log along the edges of the screen.">
+          <figcaption>As played: the cleric’s circle of healing, and every wound in the log.</figcaption>
         </figure>
       </div>
+      <p class="aside">See it again: every fight is recorded. Press P for an instant replay at full, half or quarter speed, and move the camera anywhere to watch that backhand land again.</p>
     </div>
   </section>
 
@@ -146,15 +137,14 @@
       <div>
         <p class="eyebrow">Down with your friends</p>
         <h2 id="party-title">Up to four, online</h2>
-        <p style="margin-top:20px">Invite friends from the game and take on the dungeon as a party, through Steam. Every player’s own fighter runs on their own machine, so your blows land when you throw them.</p>
+        <p style="margin-top:20px">Invite your friends through Steam and go down as a party, talking on the built-in voice chat. Every player’s fighter runs on their own machine, so your blows land when you throw them. A friend who falls can be dragged out of the fight and brought back on their feet.</p>
         <p>Playing alone? Three hired men-at-arms go down with you.</p>
-        <p class="aside">See it again: every fight is recorded. Press P for an instant replay at full, half or quarter speed, and move the camera anywhere to watch that backhand land again.</p>
       </div>
-      <figure class="shot">
-        <img src="/assets/img/fe-orcs.webp" width="1400" height="788" loading="lazy"
-             alt="In-game, low among the fighters: the party in long coats and hoods with red shields faces a band of green-skinned orcs in leather, swords raised on both sides.">
-        <figcaption>The party against an orc band.</figcaption>
-      </figure>
+        <figure class="shot">
+          <img src="/assets/img/fe-heal.webp" width="1400" height="788" loading="lazy"
+               alt="In-game: a cleric in a white coif and tabard raises a mace inside a glowing teal circle, men-at-arms with swords and red shields around them.">
+          <figcaption>The cleric heals the party.</figcaption>
+        </figure>
     </div>
   </section>
 
@@ -163,33 +153,34 @@
     <div class="wrap">
       <div class="intro">
         <p class="eyebrow">A new dungeon every run</p>
-        <h2 id="dungeon-title">The deeper you go</h2>
+        <h2 id="dungeon-title">Six floors down, the Warden waits</h2>
         <hr class="edge-rule">
-        <p>Every floor is generated: masonry halls with portcullises that drop behind you, winding caves, flooded sewers on several levels. Throw levers, drag crates onto pressure plates, find what opens the vault, and listen when the walls themselves start to talk. The deeper you go, the worse it gets. Die, and the run is over.</p>
+        <p>An expedition is six floors and about half an hour: masonry halls with portcullises that drop behind you, winding caves, flooded sewers on several levels. The floors are made for who came down: a wall for the rogue to climb, a ward for the wizard to break, graves for the cleric to shut, a doorway for the fighter to hold.</p>
+        <p>Drag a crate onto a pressure plate, pull the lever that drains the cistern, pick the vault’s lock. Listen when the walls start to talk. Rather keep going? Endless mode has no last floor.</p>
       </div>
       <div class="shots">
         <figure class="shot">
-          <img src="/assets/img/fe-court.webp" width="1400" height="788" loading="lazy"
-               alt="In-game: a melee in the Sunken Court, fighters in red and orange crowding a man on the flagstones, a spear crossing the frame and a portcullis behind.">
-          <figcaption>The Sunken Court, one of the dungeon’s set rooms.</figcaption>
+          <img src="/assets/img/fe-caves.webp" width="1400" height="788" loading="lazy"
+               alt="In-game: the party fights goblins with spears in a dark cave lit by torches and glowing green fungus.">
+          <figcaption>Goblins in the caves.</figcaption>
         </figure>
         <figure class="shot">
-          <img src="/assets/img/fe-skeletons.webp" width="1400" height="788" loading="lazy"
-               alt="In-game: the party fights three skeletons in a stone hall, one skeleton lunging with a sword from the left, another with a spear on the right.">
-          <figcaption>Skeletons shed limbs instead of blood.</figcaption>
+          <img src="/assets/img/fe-sewers.webp" width="1400" height="788" loading="lazy"
+               alt="In-game: a cleric and two men-at-arms stand shoulder to shoulder behind their shields in green-lit sewer brickwork.">
+          <figcaption>The sewers.</figcaption>
         </figure>
       </div>
       <h3 style="margin:54px 0 18px">Things that live down there</h3>
       <ul class="bestiary">
         <li>Goblins<small>Packs that fight together.</small></li>
         <li>Orcs<small>Warbands.</small></li>
-        <li>Skeletons<small>No blood to lose.</small></li>
+        <li>Skeletons<small>They shed limbs instead of blood.</small></li>
+        <li>Archers<small>Up on the galleries.</small></li>
+        <li>Casters<small>They raise the dead.</small></li>
         <li>Rats<small>Swarms.</small></li>
-        <li>Giant spiders</li>
-        <li>Mimics</li>
-        <li>Hounds</li>
-        <li>Ogres</li>
-        <li>Minotaurs</li>
+        <li>Giant spiders<small>The legs come off.</small></li>
+        <li>Mimics, hounds and ogres</li>
+        <li>Minotaurs<small>They charge.</small></li>
         <li>Stone golems<small>Only a thrust at the joints will open one.</small></li>
       </ul>
     </div>
@@ -199,7 +190,7 @@
   <section class="band" id="classes" aria-labelledby="classes-title">
     <div class="wrap">
       <div class="intro">
-        <p class="eyebrow">Fighter, wizard or cleric</p>
+        <p class="eyebrow">Four classes</p>
         <h2 id="classes-title">Choose how you go down</h2>
         <hr class="edge-rule">
       </div>
@@ -207,29 +198,44 @@
         <article class="class">
           <h3>The fighter</h3>
           <p class="arms">Sword and shield</p>
-          <p>Fences with drawn cuts and parries, and wraps the blade round a shield.</p>
+          <p>Fences in the heaviest armor, challenges a room to come at them, and braces against a charge.</p>
         </article>
         <article class="class">
           <h3>The wizard</h3>
-          <p class="arms">A staff and quick fingers</p>
-          <p>Types spells as quick directional codes under pressure: a missile, a ward, a push that knocks everyone flat, a sleep that drops a room.</p>
+          <p class="arms">Staff and quick fingers</p>
+          <p>Types spells as quick directional codes under pressure: a missile, a ward, a push that knocks everyone flat, a sleep that drops a room, a bridge of force over a chasm.</p>
         </article>
         <article class="class">
           <h3>The cleric</h3>
           <p class="arms">Mace and prayer</p>
-          <p>Heals the party, and is no swordsman.</p>
+          <p>Heals the party, raises the fallen, turns the dead and shuts their graves. No swordsman.</p>
+        </article>
+        <article class="class">
+          <h3>The rogue</h3>
+          <p class="arms">Stiletto and lockpicks</p>
+          <p>Picks the locks, disarms the traps, climbs where nobody else can, and puts the stiletto in the back of whoever turns it.</p>
         </article>
       </div>
       <div class="shots">
         <figure class="shot">
-          <img src="/assets/img/fe-sleep.webp" width="1400" height="788" loading="lazy"
-               alt="In-game: the wizard, staff levelled, sends lavender streams of the sleep spell over a cutthroat who has fallen on the flagstones.">
-          <figcaption>Sleep: a cutthroat goes down.</figcaption>
+          <img src="/assets/img/fe-ward.webp" width="1400" height="788" loading="lazy"
+               alt="In-game: a grey-bearded wizard with a staff stands inside a glowing teal dome as two orcs press in on it.">
+          <figcaption>The wizard’s ward, with an orc on either side.</figcaption>
         </figure>
         <figure class="shot">
-          <img src="/assets/img/fe-slimes.webp" width="1400" height="788" loading="lazy"
-               alt="In-game, in dark brickwork: the wizard in a green hooded robe with a staff among green slimes, a fighter beside them.">
-          <figcaption>Slimes in the deep brickwork.</figcaption>
+          <img src="/assets/img/fe-sleep.webp" width="1400" height="788" loading="lazy"
+               alt="In-game: the wizard plants a staff in a torchlit cave as streams of pale violet light settle over fallen goblins.">
+          <figcaption>Sleep drops the goblins.</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="/assets/img/fe-rogue.webp" width="1400" height="788" loading="lazy"
+               alt="In-game: four fighters with swords and shields close in a torchlit hall, one facing the camera with a thin blade raised.">
+          <figcaption>The rogue and the men-at-arms against cutthroats.</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="/assets/img/fe-bridge.webp" width="1400" height="788" loading="lazy"
+               alt="In-game: seen from behind, the wizard in a white robe walks a flat bridge of teal light between high brick walls.">
+          <figcaption>A bridge of force over a flooded pit.</figcaption>
         </figure>
       </div>
       <p class="aside">Enchanted weapons turn up in the chests: frost that slows, fire that sears, lightning, venom, and wounds that will not stop bleeding.</p>
@@ -240,22 +246,15 @@
   <section aria-labelledby="creator-title">
     <div class="wrap feature flip">
       <div>
-        <p class="eyebrow">Your own fighter</p>
+        <p class="eyebrow">Your own character</p>
         <h2 id="creator-title">Who goes down into the dark?</h2>
-        <p style="margin-top:20px">Build your character in a full creator: face, brows, eyes, hair, beard, skin, and clothes in the colours you choose. The fights leave their marks on them: torn cloth, blood, scars.</p>
+        <p style="margin-top:20px">Build your character in a full creator: face, brows, eyes, hair, beard, skin, and clothes in the colors you choose. The fights leave their marks: torn cloth, blood, scars.</p>
       </div>
-      <div class="shots" style="grid-template-columns:1fr">
         <figure class="shot">
-          <img src="/assets/img/fe-face.webp" width="1400" height="788" loading="lazy"
-               alt="The character creator, close on a young man’s face with swept grey hair, the creator’s panel of hair, beard, skin and eye options down the right.">
-          <figcaption>The creator, close on a face.</figcaption>
+          <img src="/assets/img/fe-creator.webp" width="1400" height="788" loading="lazy"
+               alt="The character creator, close on a rogue with short red hair and dark eyes, the options for hair, skin, eyes and clothes down the right.">
+          <figcaption>A rogue in the character creator.</figcaption>
         </figure>
-        <figure class="shot">
-          <img src="/assets/img/fe-cleric.webp" width="1400" height="788" loading="lazy"
-               alt="The character creator: a cleric in a white coif and a white tabard with a red sun, red hose and boots, the creator’s options down the right.">
-          <figcaption>A cleric in tabard and coif.</figcaption>
-        </figure>
-      </div>
     </div>
   </section>
 
@@ -263,12 +262,11 @@
   <section class="closing band" aria-labelledby="closing-title">
     <div class="wrap">
       <hr class="edge-rule">
-      <p class="eyebrow">Coming to Early Access</p>
+      <p class="eyebrow">Coming soon</p>
       <h2 id="closing-title">Draw your blade</h2>
-      <p>False Edge is coming to Steam Early Access for Windows and Linux. The dungeon crawl is what it offers first, and it will keep growing.</p>
+      <p>False Edge is coming to Steam for Windows and Linux. Wishlist it and Steam will tell you the day it’s out — and every wishlist helps a small studio’s game get seen.</p>
       <div class="btns">
-        <!-- At the reveal: <a class="btn btn-edge" href="https://store.steampowered.com/app/5493480/False_Edge/?utm_source=hexmonger.com&amp;utm_medium=website&amp;utm_campaign=false-edge&amp;utm_content=closing">Wishlist on Steam</a> -->
-        <span class="btn btn-soon" aria-disabled="true">Wishlist on Steam <small>SOON</small></span>
+        <a class="btn btn-edge" href="https://store.steampowered.com/app/5493480/False_Edge/?utm_source=hexmonger.com&amp;utm_medium=website&amp;utm_campaign=false-edge&amp;utm_content=closing">Wishlist on Steam</a>
       </div>
     </div>
   </section>
@@ -284,7 +282,8 @@
     <div>
       <h4>Status</h4>
       <ul>
-        <li>In development · coming to Steam Early Access</li>
+        <li>Coming soon to Steam</li>
+        <li><a href="https://store.steampowered.com/app/5493480/False_Edge/?utm_source=hexmonger.com&amp;utm_medium=website&amp;utm_campaign=false-edge&amp;utm_content=footer">Wishlist on Steam</a></li>
         <li>Windows and Linux · 1–4 players online</li>
       </ul>
     </div>
