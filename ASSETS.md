@@ -101,6 +101,21 @@ From [nvoorhies/dungeon-crawl](https://github.com/nvoorhies/dungeon-crawl) `stor
 
 `false-edge/press/files/` holds the fifteen screenshots as they are, the logos, icon and capsules as PNG, and the key art and library hero as JPEG at quality 95; `img/` has their thumbnails. `false-edge-presskit.zip` holds all of `files/`.
 
+## Dust Devils page
+
+The game is dust-devils ([nvoorhies/dust-devils](https://github.com/nvoorhies/dust-devils), private: it holds licensed models, but rendered frames of the game are fine to show). Everything is cut from its Steam store media, `store/` (made by `tools/store/make.sh` there, 2026-11-30): the key art and logo are the game's own models posed and rendered in it, never painted. Re-derive these when that set is made again.
+
+| file | source | notes |
+| --- | --- | --- |
+| `dd-hero.webp`, `dd-hero-960.webp` | `store/art/key_art_3840x2160.png` (the key art without the logo) | The full-bleed hero, 1920 and 960 wide, WebP quality 82 |
+| `dd-logo.webp` | `store/art/logo_stack.png` | Trimmed to the ink, 1000 wide with alpha, WebP quality 90. Laid over the hero's sky by the page, not baked in |
+| `dd-battle.webp`, `dd-map.webp`, `dd-roof-gun.webp`, `dd-founding.webp`, `dd-technical.webp`, `dd-met.webp`, `dd-raid.webp`, `dd-garage.webp`, `dd-highway.webp`, `dd-gate.webp`, `dd-creator.webp`, `dd-gang.webp` | `store/screenshots/` `01_battle` … `12_gang`, in that order (1920×1080) | 1400×788, WebP quality 82 |
+| `dd-banner-build.webp` and four more | `store/about/banner_*.png`, the long description's section banners (1170×110, transparent) | WebP quality 90, with alpha. They are the page's section headings, so each carries its words as alt text |
+| `dd-road.webp` | `store/art/page_background.png` (the road and the mesas with nobody on them) | 1438×810, WebP quality 80. Behind the closing section |
+| `dd-og.jpg` | `store/art/key_art_logo_3840x2160.png` | Social preview: scaled to 1200 wide and cut to 1200×630 from the middle, JPEG quality 88 |
+| `../video/dd-crew.mp4`, `dd-fight.mp4`, `dd-map.mp4` | `store/about/loop_crew.mp4`, `loop_fight.mp4`, `loop_map.mp4`, copied as they are | Silent H.264 loops of 1.5, 2.1 and 0.6 MB, played muted beside the sections. Each has a screenshot as its poster |
+| `fonts/kenney-bold.ttf` | dust-devils `store/fonts/Kenney Bold.ttf`, from Kenney's All-in-1 pack | The logo's and banners' letters, for the page's other headings and buttons. CC0 (`LICENSE-kenney-bold.txt`), served unmodified |
+
 ## Goblin Hunt page
 
 | file | source | notes |
